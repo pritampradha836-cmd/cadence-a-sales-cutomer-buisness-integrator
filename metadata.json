@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Sales and customer-discovery call analyzer with speaker-labeled transcripts, engagement timelines, and 3-wins / 3-opportunities coaching cards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
